@@ -63,6 +63,7 @@ AI 工具爆炸式增长，但大多数导航站广告泛滥、信息过时、�
 - 📚 [书灵.skill](https://github.com/AnonymousLeeJJ/shuling-skill) — 把书、课程或资料蒸馏成可调用的 AI 顾问
 - 🧩 [Agent Skills 中文导航](https://github.com/AnonymousLeeJJ/awesome-agent-skills-zh) — 精选真实可用的 Agent Skills、合集与规范资源
 - 🩺 [Repo Doctor](https://github.com/AnonymousLeeJJ/repo-doctor) — GitHub 仓库体检工具，生成 100 分制开源项目健康报告
+- [ReMynd](https://remyndai.com) — macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ## 📄 许可
 
