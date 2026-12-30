@@ -51,6 +51,7 @@
     { "name": "Luma Dream Machine", "url": "https://lumalabs.ai", "category": "video", "price": "freemium", "cn": false, "description": "图生视频效果自然，首尾帧控制精准" },
     { "name": "海螺视频", "url": "https://hailuoai.com/video", "category": "video", "price": "freemium", "cn": true, "description": "MiniMax 出品，人物表演细腻，中文提示词友好" },
     { "name": "Vidu", "url": "https://www.vidu.com", "category": "video", "price": "freemium", "cn": true, "description": "生数科技出品，动漫风格表现出色，生成速度快" },
+    { "name": "净影 VidTidy", "url": "https://vidtidy.cn/tools/subtitle-remover", "category": "video", "price": "freemium", "cn": true, "description": "AI去硬字幕：框选字幕区逐帧补绘背景，自有/授权素材用，注册送50积分" },
     { "name": "Suno", "url": "https://suno.com", "category": "audio", "price": "freemium", "cn": false, "description": "一句话生成完整歌曲（含人声），质量惊艳" },
     { "name": "海绵音乐", "url": "https://www.haimian.com", "category": "audio", "price": "free", "cn": true, "description": "字节出品的中文 AI 音乐生成，中文歌词处理自然" },
     { "name": "ElevenLabs", "url": "https://elevenlabs.io", "category": "audio", "price": "freemium", "cn": false, "description": "最强 AI 配音与声音克隆，多语言情感表达真实" },
